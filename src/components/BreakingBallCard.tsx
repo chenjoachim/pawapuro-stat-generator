@@ -10,7 +10,7 @@ export function BreakingBallCard({ balls }: BreakingBallCardProps) {
   return (
     <div className="bg-gray-800/60 border border-gray-700/50 rounded-xl p-5 space-y-3">
       <h3 className="text-sm font-semibold text-gray-400 uppercase tracking-wider flex items-center gap-2">
-        <span className="text-purple-400">🌀</span> 変化球サジェスト
+        <span className="text-purple-400">🌀</span> 変化球 建議
       </h3>
       <div className="space-y-2">
         {balls.map((ball) => (

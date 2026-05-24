@@ -28,7 +28,7 @@ export function calculatePlayer(name: string, traits: Traits): PlayerResult {
   };
 
   // Pitcher Stats
-  const velocity          = clamp(145 + 3*p + 2*t + 2*e, 130, 160);
+  const velocity          = clamp(150 + 3*p + 2*t + 2*e, 130, 160);
   const control           = clamp(65 + 6*d + 5*s + 3*b + 1*c, 35, 95);
   const stamina           = clamp(65 + 6*t + 4*s + 3*a, 35, 95);
   const breakingBallPoints = clamp(8 + b + k + d, 5, 13);

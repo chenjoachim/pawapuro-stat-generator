@@ -48,7 +48,7 @@ export default function App() {
             <h1 className="text-sm font-bold text-white tracking-tight">
               Friend Pawapuro Stat Generator
             </h1>
-            <p className="text-xs text-gray-400">Based on your impression of them</p>
+            <p className="text-xs text-gray-400">根據你對他的印象</p>
           </div>
         </div>
       </header>
@@ -57,7 +57,7 @@ export default function App() {
         {/* Friend Name */}
         <section className="space-y-2">
           <label className="text-sm font-medium text-gray-300" htmlFor="name">
-            Friend's name / nickname
+            朋友名字 / 暱稱
           </label>
           <input
             id="name"
@@ -73,9 +73,9 @@ export default function App() {
         <section className="space-y-3">
           <div className="flex items-center justify-between">
             <h2 className="text-sm font-semibold text-gray-300 uppercase tracking-wider">
-              Trait Scores
+              特質評分
             </h2>
-            <span className="text-xs text-gray-500">1 = not like them · 3 = neutral · 5 = very like them</span>
+            <span className="text-xs text-gray-500">1 = 完全不像 · 3 = 普通 · 5 = 非常像</span>
           </div>
           <div className="grid gap-3">
             {(Object.keys(TRAIT_QUESTIONS) as (keyof Traits)[]).map((key) => (

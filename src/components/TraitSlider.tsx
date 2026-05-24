@@ -7,11 +7,11 @@ interface TraitSliderProps {
 }
 
 const SCORE_LABELS: Record<number, string> = {
-  1: 'まったく違う',
-  2: 'あまり違う',
+  1: '完全不像',
+  2: '比較不像',
   3: '普通',
-  4: 'わりとそう',
-  5: 'まさにそう',
+  4: '比較像',
+  5: '非常像',
 };
 
 export function TraitSlider({ traitKey, label, question, value, onChange }: TraitSliderProps) {
